@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News Navbar</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #ffffff;
+      }
+      .nav-link {
+        transition: color 0.2s;
+      }
+      .story-card {
+        min-height: 250px;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <nav class="bg-white border-b border-gray-100 px-4 py-3 sm:px-6">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
+        <div class="flex items-center">
+          <div class="text-blue-500">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-8 h-8"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+              />
+              <path
+                d="M12 1L12 23C6.84 21.74 3 16.55 3 11V5L12 1Z"
+                fill="#38BDF8"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div
+          class="hidden md:flex items-center flex-wrap justify-center gap-4 lg:gap-6"
+        >
+          <a href="#" class="nav-link text-gray-400 text-sm font-medium"
+            >World</a
+          >
+          <a href="#" class="nav-link text-gray-400 text-sm font-medium"
+            >Sports</a
+          >
+          <a href="#" class="nav-link text-gray-400 text-sm font-medium"
+            >Opinion</a
+          >
+          <a href="#" class="nav-link text-black text-sm font-medium"
+            >LifeStyle</a
+          >
+          <a href="#" class="nav-link text-gray-400 text-sm font-medium"
+            >Business</a
+          >
+          <a href="#" class="nav-link text-gray-400 text-sm font-medium"
+            >Culture</a
+          >
+          <a href="#" class="nav-link text-gray-400 text-sm font-medium"
+            >Fashion</a
+          >
+          <a href="#" class="nav-link text-gray-400 text-sm font-medium"
+            >Tech</a
+          >
+        </div>
+
+        <div class="flex items-center">
+          <div
+            class="w-10 h-10 rounded-full overflow-hidden border border-gray-200 cursor-pointer shrink-0"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+              alt="Profile"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="px-4 sm:px-6 lg:px-8 w-full">
+      <section class="mx-auto max-w-5xl py-8 sm:py-10 lg:py-12">
+        <div class="max-w-2xl">
+          <h1
+            class="text-xl font-extrabold tracking-tight text-gray-950 sm:text-3xl"
+          >
+            LifeStyle
+          </h1>
+          <p
+            class="mt-4 max-w-xl text-lg leading-snug text-gray-800 sm:text-[1rem]"
+          >
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Accusantium eligendi illo minus sed ea sequi.
+          </p>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 gap-3 md:grid-cols-12 lg:gap-4">
+          <article
+            class="story-card relative overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#ececec_0%,#f6f6f6_38%,#c96d2a_39%,#8f4515_100%)] md:col-span-6"
+          >
+            <div class="absolute inset-0 bg-black/15"></div>
+            <div
+              class="relative flex h-full flex-col justify-between p-4 text-white sm:p-5"
+            >
+              <div>
+                <p class="text-lg font-medium text-white/80">Food</p>
+                <h2
+                  class="mt-1 max-w-sm text-2xl font-extrabold leading-tight sm:text-[2rem]"
+                >
+                  Wake Up and Smell the Coffee
+                </h2>
+              </div>
+              <div
+                class="inline-flex w-fit rounded-md bg-white px-4 py-2 text-lg font-extrabold text-[#c22f2f] shadow-sm"
+              >
+                Read for $0.09
+              </div>
+            </div>
+          </article>
+
+          <div class="grid gap-3 md:col-span-6 md:grid-cols-2 lg:gap-4">
+            <article
+              class="story-card relative overflow-hidden rounded-2xl bg-[linear-gradient(180deg,#f5f0e8_0%,#e7dfc6_100%)]"
+            >
+              <div
+                class="absolute inset-0 bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.95),transparent_30%),radial-gradient(circle_at_70%_75%,rgba(120,110,80,0.18),transparent_26%)]"
+              ></div>
+              <div
+                class="relative flex h-full flex-col justify-between p-4 text-white sm:p-5"
+              >
+                <div>
+                  <p class="text-base font-medium text-white/80">
+                    Architecture
+                  </p>
+                  <h2
+                    class="mt-1 max-w-[12rem] text-2xl font-extrabold leading-tight sm:text-[1.9rem]"
+                  >
+                    The Brand New NASA OFFICE
+                  </h2>
+                </div>
+                <div
+                  class="inline-flex w-fit rounded-md bg-white px-4 py-2 text-lg font-extrabold text-[#6d9c76] shadow-sm"
+                >
+                  Read for $0.09
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="story-card relative overflow-hidden rounded-2xl bg-[linear-gradient(180deg,#121712_0%,#071b18_55%,#0a0a0a_100%)]"
+            >
+              <div
+                class="absolute inset-0 bg-[radial-gradient(circle_at_25%_30%,rgba(0,255,255,0.22),transparent_28%),radial-gradient(circle_at_80%_50%,rgba(255,196,0,0.2),transparent_24%)]"
+              ></div>
+              <div
+                class="relative flex h-full flex-col justify-between p-4 text-white sm:p-5"
+              >
+                <div>
+                  <p class="text-base font-medium text-white/80">Travel</p>
+                  <h2
+                    class="mt-1 max-w-[14rem] text-2xl font-extrabold leading-tight sm:text-[1.9rem]"
+                  >
+                    Experience the saharan Sands
+                  </h2>
+                </div>
+                <div
+                  class="inline-flex w-fit rounded-md bg-white px-4 py-2 text-lg font-extrabold text-[#118ea4] shadow-sm"
+                >
+                  Read for $0.09
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="grid gap-3 md:col-span-6 md:grid-cols-2 lg:gap-4">
+            <article
+              class="story-card relative overflow-hidden rounded-2xl bg-[linear-gradient(180deg,#4a2f1c_0%,#1f140d_100%)]"
+            >
+              <div
+                class="absolute inset-0 bg-[radial-gradient(circle_at_50%_15%,rgba(255,214,160,0.18),transparent_26%)]"
+              ></div>
+              <div
+                class="relative flex h-full flex-col justify-between p-4 text-white sm:p-5"
+              >
+                <div>
+                  <p class="text-base font-medium text-white/80 uppercase">
+                    Interior
+                  </p>
+                  <h2
+                    class="mt-1 max-w-[12rem] text-2xl font-extrabold leading-tight sm:text-[1.9rem]"
+                  >
+                    9 Air-Cleaning Plants Home Needs
+                  </h2>
+                </div>
+                <div
+                  class="inline-flex w-fit rounded-md bg-white px-4 py-2 text-lg font-extrabold text-[#cc7a16] shadow-sm"
+                >
+                  Read for $0.09
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="story-card relative overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#c58b54_0%,#8d4918_40%,#f0c7a1_100%)]"
+            >
+              <div class="absolute inset-0 bg-black/10"></div>
+              <div
+                class="relative flex h-full flex-col justify-between p-4 text-white sm:p-5"
+              >
+                <div>
+                  <p class="text-base font-medium text-white/80">Food</p>
+                  <h2
+                    class="mt-1 max-w-[12rem] text-2xl font-extrabold leading-tight sm:text-[1.9rem]"
+                  >
+                    One Month Sugar Detox
+                  </h2>
+                </div>
+                <div
+                  class="inline-flex w-fit rounded-md bg-white px-4 py-2 text-lg font-extrabold text-[#c07a48] shadow-sm"
+                >
+                  Read for $0.09
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <article
+            class="story-card relative overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#0f5b7c_0%,#17a0cc_35%,#050b16_100%)] md:col-span-6"
+          >
+            <div
+              class="absolute inset-0 bg-[radial-gradient(circle_at_40%_20%,rgba(255,255,255,0.58),transparent_28%),radial-gradient(circle_at_70%_80%,rgba(255,0,0,0.28),transparent_22%)]"
+            ></div>
+            <div
+              class="relative flex h-full flex-col justify-between p-4 text-white sm:p-5"
+            >
+              <div>
+                <p class="text-base font-medium text-white/80">photography</p>
+                <h2
+                  class="mt-1 max-w-sm text-2xl font-extrabold leading-tight sm:text-[1.9rem]"
+                >
+                  Shooting Minimal Instagram
+                </h2>
+              </div>
+              <div
+                class="inline-flex w-fit rounded-md bg-white px-4 py-2 text-lg font-extrabold text-[#1f2aa4] shadow-sm"
+              >
+                Read for $0.09
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
